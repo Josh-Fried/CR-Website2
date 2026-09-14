@@ -53,7 +53,7 @@ const NAV_BAR_HTML_TEMPLATE = `
                                                 <li class="menu-item submenu-link" data-path="/for-sale/bayview-condos"><a href="/for-sale/bayview-condos">Bay View Condos</a></li>
                                                 <li class="menu-item submenu-link" data-path="/luxury-living/beach-club"><a href="/luxury-living/beach-club">Beach Club</a></li>
                                                 <li class="menu-item submenu-link" data-path="/luxury-living/waterfall"><a href="/luxury-living/waterfall">Waterfall</a></li>
-                                                <li class="menu-item submenu-link" data-path="/for-sale/casa-uno"><a href="/for-sale/casa-uno">Casa Uno</a></li>
+                                                <li class="menu-item submenu-link" data-path="/for-sale/bayview-estate"><a href="/for-sale/bayview-estate">Bay View Estate</a></li>
                                                 <li class="menu-item submenu-link" data-path="/luxury-living/area-growth"><a href="/luxury-living/area-growth">Area Growth</a></li>
                                                 <li class="menu-item submenu-link" data-path="/luxury-living/restaurants"><a href="/luxury-living/restaurants">Restaurants</a></li>
                                             </ul>
@@ -119,7 +119,7 @@ const NAV_BAR_HTML_TEMPLATE = `
                                     <li class="menu-item"><a href="/for-sale/bayview-condos">Bay View Condos</a></li>
                                     <li class="menu-item"><a href="/luxury-living/beach-club">Beach Club</a></li>
                                     <li class="menu-item"><a href="/luxury-living/waterfall">Waterfall</a></li>
-                                    <li class="menu-item"><a href="/for-sale/casa-uno">Casa Uno</a></li>
+                                    <li class="menu-item"><a href="/for-sale/bayview-estate">Bay View Estate</a></li>
                                     <li class="menu-item"><a href="/luxury-living/area-growth">Area Growth</a></li>
                                     <li class="menu-item"><a href="/luxury-living/restaurants">Restaurants</a></li>                                
                                 </ul>
